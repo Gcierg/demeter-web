@@ -21,7 +21,8 @@
 
   // ---------------------------------------------------------------- videos (Spanish audio; EN / PT subtitles follow the page language)
   const VIDEOS = [['corporativo', 'v.corporativo', 'cover_corporativo'], ['aliados', 'v.aliados', 'cover_aliados'], ['del_suelo_a_tu_mesa', 'v.voxel', 'cover_voxel'],
-    ['nanomix', 'v.nanomix', 'cover_nanomix'], ['nanoxtinger', 'v.nanoxtinger', 'cover_nanoxtinger'], ['nanosteel', 'v.nanosteel', 'cover_nanosteel']];
+    ['nanomix', 'v.nanomix', 'cover_nanomix'], ['nanoxtinger', 'v.nanoxtinger', 'cover_nanoxtinger'], ['nanosteel', 'v.nanosteel', 'cover_nanosteel'],
+    ['nematodos', 'v.nematodos', 'cover_nematodos'], ['sideroforos', 'v.sideroforos', 'cover_sideroforos'], ['fusarium', 'v.fusarium', 'cover_fusarium']];
   const grid = $('#vgrid');
   VIDEOS.forEach(([file, key, cover]) => {
     const c = document.createElement('div'); c.className = 'vcard'; c.dataset.title = key;

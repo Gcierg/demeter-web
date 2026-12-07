@@ -19,3 +19,11 @@
 | El viaje de la espora: menos tóxico para quien lo aplica; fácil de diluir y dosificar; horarios convenientes para máxima eficacia; sirve con bomba de espalda, tractor, goteo o dron sin tapar boquillas; se aprovechan otras aplicaciones sin costo extra; vigor de la planta, microbiota del suelo y simbiosis | dicho por el cliente (chat, 2026-11-10); "toxicidad nula para las personas que lo apliquen" y compatibilidad con otros agroquímicos constan en la hoja "Nuestra Formulación" |
 | Contacto: sin distribuidor en Honduras; Nicaragua: Yader León, Creciente Agrícola | cambio del cliente en el repositorio (2026-11-11) |
 | También acompañan caña, maíz, hortalizas y frutales (sin ficha técnica en la web) | pedido del cliente (chat, 2026-11-11) |
+
+## Videos 7–9 (serie "cómo funciona")
+
+| Video | Claims and sources |
+|---|---|
+| Nematodos: XTINGER + STEEL | `../demeter-nematodos/FACTS.md`. The combination being better than STEEL alone in plantain and rice, and the root-wall barrier, come from the company (WhatsApp, Dec 2026) |
+| La carrera del hierro | `../demeter-sideroforos/FACTS.md`. Siderophore mechanism from the company's PDFs on Trichoderma and siderophores |
+| XTINGER vs Fusarium | `../demeter-fusarium/FACTS.md`. Dual-culture bioassay PDF (23–30/11/2026); photos only, no figures claimed |
